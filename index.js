@@ -107,3 +107,28 @@ projects.forEach((project)=>{
 });
     };
 });
+
+
+//==============MOBILE NAV SECTION ANIMATION==========
+
+let showBtn = document.querySelector('.show');
+let hideBtn = document.querySelector('.hide');
+let navMenu = document.querySelector('.nav-links');
+
+function showMenu(){
+    navMenu.classList.add('active');
+}
+
+function hideMenu(){
+    navMenu.classList.remove('active');
+}
+
+showBtn.addEventListener('click', showMenu);
+
+hideBtn.addEventListener('click', hideMenu);
+
+document.addEventListener('click', function(e){
+    if(!navMenu.contains(e.target) && !showBtn.contains(e.target)){
+        hideMenu();
+    }
+});

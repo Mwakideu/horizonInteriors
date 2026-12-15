@@ -17,12 +17,13 @@
     <body>
         <section class="header-section">
             <nav>
+                <img src="./images/black-logo-icon.png" class="black-logo-icon">
                 <div class="nav-links">
                     <ul>
                         <li><a href="index.html">HOME</a></li>
                         <li><a href="services.html">SERVICES</a></li>
                         <li><a href="projects.html">PROJECTS</a></li>
-                        <li><a href="index.html"><img src="./images/logo-black.png" class="logo"></a></li>
+                        <a href="index.html"><img src="./images/logo-black.png" class="logo"></a>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="contact.html">CONTACT US</a></li>
                     </ul>
@@ -31,6 +32,8 @@
                     <i class="fa-solid fa-phone"></i>
                     <p>+25414735893</p>
                 </div>
+                <i class="fa-solid fa-bars show"></i>
+                <i class="fa-solid fa-xmark hide"></i>
             </nav>
             <div class="allHeader-content">
                 <div>
@@ -42,34 +45,65 @@
         </section>
 
         <!-----------CONTACT SEC------->
-        <section>
-            <div class="contacts">
-                <div>
+        <section class="my-contacts">
+            <div class="contactsB">
+                <div class="contact-text">
                     <h3>TELL US ABOUT YOUR SPACE</h3>
                     <P>Every great space begins with an idea. Share a little about your project, your aspirations and what you have in mind. We'll be happy to explore the possibilities with you.</P>
                     <div>
+                        <div>
                         <i class="fa-solid fa-phone"></i><p>+25414735893</p>
+                        </div>
+                        <div>
                         <i class="fa-solid fa-envelope"></i><p>horizoninteriors@gmail.com</p>
+                        </div>
                     </div>
                 </div>
-                <div>
-                    <form class="contact-form">
-                        <input type="text" placeholder="Enter your name">
-                        <input type="email" placeholder="Enter email">
-                        <input type="tel" placeholder="Enter phone number">
-                        <select>
-                            <option value="">choose service</option>
-                            <option value="service1">Residential Interior Design</option>
-                            <option value="service2">Interior Design Consultation</option>
-                            <option value="service3">Space Planning</option>
-                            <option value="service4">Interior Renovation</option>
-                            <option value="service5">Styling And Finishing</option>
-                        </select>
-                        <input type="text" placeholder="Tell us about your project">
+                <div class="contact-form">
+                    <form>
+                        <div>
+                            <label>Name</label>
+                            <input type="text" placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label>Email</label>
+                            <input type="email" placeholder="Enter email" required>
+                        </div>
+                        <div>
+                            <label>Phone No.</label>
+                            <input type="tel" placeholder="Enter phone number" required>
+                        </div>
+                        <div>
+                            <label>Service type</label>
+                            <select>
+                                <div>
+                                <option value="">choose service</option>
+                                <option value="service1">Residential Interior Design</option>
+                                <option value="service2">Interior Design Consultation</option>
+                                <option value="service3">Space Planning</option>
+                                <option value="service4">Interior Renovation</option>
+                                <option value="service5">Styling And Finishing</option>
+                                <option value="service5">Something else...</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Message</label>
+                            <textarea class="message" placeholder="Message" required></textarea>
+                        </div>
+                        <button>SUBMIT</button>
+                        <div class="success-message"></div>
                     </form>
                 </div>
             </div>
         </section>
+
+
+  <!------------MAP---------->
+  <section>
+    <div class="google-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.364608379869!2d36.799728917588624!3d-1.2681032268921055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f173c0a1f9de7%3A0xad2c84df1f7f2ec8!2sWestlands%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1796985629861!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </section>      
   <!------Footer----->
         <section>
             <footer>
@@ -103,5 +137,7 @@
             </footer>
         </section>
 
+
+        <script src="index.js"></script>
         </body>
         </html>
