@@ -4,6 +4,14 @@
     box-sizing:border-box;
     font-family: montserrat; 
 }
+@font-face {
+  font-family: GROW MAJUOR; /* Give your font a name */
+  src: url('./fonts/GROWMAJOUR.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 h1, h2, h3, h4{
     font-family: GROW MAJOUR;
     color: #3A3A3A;
