@@ -1,0 +1,774 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+    font-family: montserrat; 
+}
+h1, h2, h3, h4{
+    font-family: GROW MAJOUR;
+    color: #3A3A3A;
+}
+.header-section{
+    background:  linear-gradient(
+    to left,
+    rgba(242, 237, 230, 0.95) 0%,   /* Warm Cream */
+    rgba(242, 237, 230, 0.8) 30%,
+    rgba(242, 237, 230, 0.4) 55%,
+    rgba(242, 237, 230, 0) 75%
+  ), url(./images/living-room.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+}
+nav {
+    background-color: #F2EDE6;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+.nav-links{
+    display: flex;
+    justify-content:center;
+    width:100%;
+    margin: 5px 0 5px 100px;
+}
+.contacts{
+    padding-right:50px;
+    display:flex;
+    align-items:center;
+}
+.contacts i{
+    color:#7B5A1A;
+    margin-right:5px;
+}
+.nav-links .logo{
+    width: 80px;
+    margin: 0 50px;
+}
+.nav-links ul{
+    display:flex;
+    list-style-type: none;
+    align-items: center;
+}
+.nav-links ul li a{
+    margin:0 15px;
+    color: #000000;
+    font-weight:400;
+    text-decoration: none;
+}
+.header-content{
+  margin: 80px 50px 0 0;
+  text-align: right;
+}
+.header-content h2{
+    color:#7B5A1A;
+    font-size: 1rem;
+    font-family: montserrat;
+    font-weight:400;
+}
+.header-content .line{
+    width: 80px;
+    height: 2px;
+    background-color:#7B5A1A;
+    float: right;
+    margin-top: 10px;
+}
+.header-content h1{
+    font-size: 3.5rem;
+    margin-top: 35px;
+    color:#3A3A3A;
+}
+.header-content h1 span{
+    color:#7B5A1A;
+    font-family: GROW MAJOUR;
+}
+.header-content .btn1, .allHeader-content .btn1{
+    background-color: #7B5A1A;
+    border: none;
+    color:#F2EDE6;
+    padding: 10px;
+    border-radius: 5px;
+    display: block;
+    float:right;
+    margin-top:15px;
+    cursor: pointer;
+    border: solid #7B5A1A 2px;
+}
+.header-content .btn2, .allHeader-content .btn2{
+    background-color: #7B5A1A;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    display: block;
+    float:right;
+    margin:15px 10px 0 0;
+    background-color: transparent;
+    border: solid #7B5A1A 2px;
+    cursor: pointer;
+}
+
+/*------the rest of the pages hero section apart from the landing page----*/
+.allHeader-content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:65vh;
+    background-image: linear-gradient(rgba(243, 238, 231, 0.2), rgba(243, 238, 231, 0.5)), url("./images/living-room.jfif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.allHeader-content div h1{
+text-align: center;
+}
+
+/*------About Section-----------*/
+
+.about{
+    margin: 50px 40px 0 40px;
+}
+.about .about-title{
+    display: inline-flex;
+    border: solid #7B5A1A 1px;
+    padding: 5px 15px;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom:20px;
+}
+.about h2{
+    font-size:15px;
+}
+.about .about-contents{
+    display:flex;
+}
+.about .about-images{
+    position:relative;
+}
+.about div h3{
+    font-size: 4rem;
+    font-weight:800;
+    Margin-right: 40px;
+}
+.about-contents div h3 span{
+    color:#7B5A1A;
+    font-family: GROW MAJOUR;
+}
+.about-contents div p{
+    margin-right:150px;
+    margin-top: 20px;
+}
+.about div .living-room{
+    width:500px;
+}
+.about div .kitchen{
+    width:240px;
+    position: absolute;
+    margin-left: -90px;
+    margin-top: 80px;
+    border-radius: 130px 130px 0 0;
+    border: solid white 5px;
+}
+.about-contents div div{
+     margin-top: 30px;
+}
+.about-contents div a{
+    border: solid #7B5A1A 2px;
+    border-radius: 10px;
+    color:#7B5A1A;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+.about-contents div a:hover{
+    color:#F2EDE6;
+    background-color:#7B5A1A;
+}
+
+/*--------Intersect section--------*/
+.intersect-content{
+    display: flex;
+    background-color:#3A3A3A;
+    padding:20px 40px;
+    gap:20px;
+}
+.intersect-content .years{
+    border: solid #A59B92 10px;
+    display:flex;
+    align-items: center;
+    padding: 10px;
+    flex:1;
+    justify-content: center;
+}
+.intersect-content .counter{
+    font-size: 10rem;
+    font-weight:800;
+    color:#7B5A1A; 
+}
+.intersect-content .years p{
+    color:#F2EDE6;
+    font-size: 1.6rem;
+    margin-left: 10px;
+}
+.intersect-content .inter-quote{
+    font-size: 3rem;
+    font-weight:700;
+    flex: 1;
+    text-align:center;
+    color:#F2EDE6;
+}
+.intersect-content .inter-details{
+    flex:1;
+    text-align:center;
+    margin-top:auto;
+    margin-bottom: auto;
+    color:#F2EDE6;
+}
+
+
+/*------ServiceB--------*/
+.services{
+    margin:50px 0 10px 40px;
+}
+.services h3{
+    text-align: center;
+    font-size: 3rem;
+    margin-top:30px;
+}
+.services h3 span{
+    font-family: GROW MAJOUR;
+    color:#7B5A1A;
+}
+.serviceB{
+    display: flex;
+    margin: 80px 40px;
+}
+.serviceB .imgB img{
+    width: 550px;
+    height:500px;
+    border-radius: 50px;
+    object-fit: cover;
+    object-position: center;
+
+    /*animation: animateImg 3s ease forwards;*/
+}
+.serviceB .imgB .animate-img{
+    animation: animateImg 0.7s ease-out forwards;
+}
+@keyframes animateImg{
+    0%{
+        transform: translateY(15px);
+        opacity: 0.5;
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+.service-list{
+    margin-left : 50px;
+    width: 500px;
+}
+.service-list div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin:20px 0;
+}
+.service-list p{
+    font-size: 1.5rem;
+    font-weight:500;
+    border-bottom:1px solid #3A3A3A;
+    padding:20px 0;
+    width: 100%; 
+}
+.service-list p span{
+    color:#A59B92;
+}
+.service-list div .serv-icon{
+    width: 30px;
+    height:30px;
+}
+
+/*------Projects---------*/
+.projects{
+    margin: 0 40px 20px;
+    position: relative;
+    z-index:1;
+}
+.projects::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Place behind text */
+  background-image: url('./images/b-sketch.jfif');
+  background-size: cover;
+  opacity: 0.05; /* Reduce image opacity to 50% */
+}
+#p-title{
+     display: inline-flex;
+    border: solid #7B5A1A 1px;
+    padding: 5px 15px;
+    align-items: center;
+    border-radius: 20px;
+}
+#p-title h2{
+    font-size:15px;
+}
+.projects h3{
+    text-align: center;
+    font-size: 3rem;
+    margin:20px 0px 50px 0px;
+}
+.projects h3 span{
+    color:#7B5A1A;
+    font-family:GROW MAJOUR;
+}
+.our-projects{
+    display:flex;
+    justify-content:center;
+    width:100%;
+}
+.our-projects .project1{
+    margin:0 20px;
+}
+.our-projects>div>img{
+    width:300px;
+    height:400px;
+    border-radius:20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.our-projects .project1{
+    position: relative;
+}
+.our-projects .project1 .img-overlay{
+    position: absolute;
+    top:0%;
+    left:0;
+    width:100%;
+    height:100%;
+    opacity:0;
+
+    transition:0.25s;
+    transform: translateY(10px);
+    transition: transform 0.6s;
+}
+.our-projects .project1 .img-overlay:hover{
+    opacity:1;
+    transform: translate(0);
+}
+.our-projects .project1 .overlay-content{
+    position:absolute;
+    top:70%;
+    border-radius: 0 0 20px 20px;
+    padding:26px 0;
+    width:100%;
+    background: rgba(242, 237, 230, 0.7);
+    text-align:center;
+}
+.project1 .img-title{
+    color:#3a3a3a;
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    width:80%;
+}
+.project1 .img-description{
+    color:#3a3a3a;
+    display:block;
+    margin-right: auto;
+    margin-left: auto;
+    width:80%;
+}
+
+/*-------How We Work-------*/
+.workProcess{
+    margin: 80px 40px 40px;
+    position: relative;
+}
+.workProcess::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-image: url(./images/processbg1.jpg);
+    opacity: 0.05;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.workProcess h3{
+    margin: 20px 0 50px 0;
+    font-size: 3rem;
+}
+.workProcess h3 span{
+    color:#7B5A1A;
+    font-family: GROW MAJOUR;
+}
+.designProcess{
+    display: flex;
+    padding-bottom:50px;
+}
+.designProcess div{
+    margin: 0 20px;
+    width: 300px
+}
+.designProcess img{
+    width: 250px;
+    height:150px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+.designProcess .process1{
+    height:340px;
+}
+.designProcess .process2{
+    margin-top:40px;
+    height:340px;
+}
+.designProcess .process3{
+    margin-top:80px;
+    height:340px;
+}
+.designProcess .process4{
+    margin-top:120px;
+    height:340px;
+}
+.designStep{
+    background-color: #ffffff;
+    border-radius:10px;
+    padding:10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+.designStep h4{
+    margin: 5px 0;
+}
+.designStep .number{
+    font-family: GROW MAJOUR;
+    font-size: 5rem;
+    text-align: right;
+    color:#c2c1c1;
+    margin:5px 0;
+}
+
+/*-------Testimonials--------*/
+.testimonials{
+    margin: 80px 40px 40px;
+}
+.our-testimonies{
+    display: flex;
+}
+.our-testimonies .testimony img{
+    border: solid #3a3a3a 2px;
+    width:70px;
+    height:70px;
+    border-radius: 50%;
+    margin-top:-45px;
+    margin-bottom:20px;
+    object-fit: cover;
+    object-position: center;
+}
+.testimonials h3{
+    text-align: center;
+    font-size: 3rem;
+    margin:20px 0px 50px 0px;
+}
+.testimonials h3 span{
+    color:#7B5A1A;
+    font-family:GROW MAJOUR;
+}
+.testimonials .testimony{
+    flex: 1;
+    text-align:center;
+    margin: 0 20px;
+    background-color:#F2EDE6;
+    border-radius: 20px;
+    padding:20px;
+    color:#3a3a3a;
+
+    transition: all 0.3s;
+}
+.testimonials .testimony:hover{
+    background-color:#3a3a3a;
+    color:#F2EDE6;
+}
+.testimonials .testimony .name{
+    margin-top:10px;
+    font-weight:700;
+}
+.testimonials .testimony .name i{
+    font-weight:400;
+    font-size:0.8rem;
+}
+.testimonials .testimony p i{
+    font-size:2rem;
+}
+
+/*-------Footer------*/
+footer{
+    background:#3a3a3a;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 0 30px 0;
+    align-items:center;
+    color:#F2EDE6
+}
+.footer > :nth-child(3){
+    text-align: right;
+}
+.footer p{
+    color: #fff;
+}
+.footer img{
+    width:150px;
+}
+.footer .quote{
+    font-size:1.5rem;
+    margin:20px 0;
+}
+.footer ul li{
+    list-style-type: none;
+    margin-bottom:20px;
+    font-size:1rem;
+}
+.footer .phone-no{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+.footer .email{
+    font-size:1.5rem;
+    margin-bottom:20px;
+}
+.footer div i{
+    color:#7B5A1A;
+    font-size:1.5rem;
+}
+footer .creator{
+    color:#A59B92;
+    text-align:center;
+    padding:10px 0 20px 0;
+}
+
+/*-------SERVICE PAGE--------*/
+
+.services-page{
+    margin: 0 40px;
+}
+.services-page .title{
+    display: inline-flex;
+    border: solid #7B5A1A 1px;
+    padding: 5px 5px;
+    align-items: center;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+.services-page .title h2{
+    font-size: 15px;
+}
+.services-page .heading-title{
+    text-align: center;
+    margin: 20px 60px 50px;
+}
+.services-page .heading-title h3{
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+}
+.services-page .ID-serve{
+    display: flex;
+    justify-content: center;
+    background-color:#F2EDE6;
+}
+.services-page .ID-serve img{
+    height:500px;
+    object-fit: cover;
+    object-position: center;
+    width:100%;
+}
+.services-page .ID-serve .serv1-content{
+    flex:1;
+}
+.services-page .ID-serve .serv1-content h3{
+    font-size: 1.4rem;
+    color:#0e0d0d;
+    margin-bottom: 20px;
+    padding: 80px 0 0 50px;
+}
+.services-page .ID-serve .serv1-content li{
+    font-size:1.1rem;
+    margin:10px 0 0 50px;
+}
+.services-page .ID-serve .serv-img1{
+    position: relative;
+    flex:1;
+}
+.services-page .ID-serve .tagline{
+    position: absolute;
+    bottom:0;
+    left: 20px;
+    background-color:#F2EDE6;
+    border-radius: 10px;
+    padding:5px;
+    margin-bottom: 10px;
+}
+.ID-serve .serv1-content p{
+    font-weight:400;
+    margin:0 30px 20px 50px;
+    font-size: 1.2rem;
+}
+
+
+/*-------PROJECT PAGE--------*/
+
+.projects2{
+    margin: 30px 40px;
+}
+.projects2 #p-title{
+    margin-bottom:30px;
+}
+.projects2 h3{
+    text-align: center;
+    font-size: 2.5rem;
+    
+}
+.projects2>p{
+    text-align: center;
+    margin: 10px 80px 40px;
+}
+.projectB{
+    width:85%;
+    margin: 0px auto 60px;
+    position: relative;
+}
+.projectB h4{
+    font-size:1.5rem;
+    text-align: left;
+    margin-bottom: 5px;
+}
+.projectB p{
+    font-size:1.1rem;
+    margin-bottom: 15px;
+}
+.projectB img{
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+    width:100%;
+    height:90vh;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.projectB img.two{
+    position:absolute;
+    width:100px;
+    height:150px;
+    bottom:10px;
+    left:69%;
+    border: 5px solid #c6c5c5;
+    transition: 0.3s all;
+}
+.projectB img.three{
+    position:absolute;
+    width:100px;
+    height:150px;
+    bottom:10px;
+    left:80%;
+    border: 5px solid #c6c5c5;
+    transition: 0.3s all;
+}
+.projectB img.four{
+    position:absolute;
+    width:100px;
+    height:150px;
+    bottom:10px;
+    left:91%;
+    border: 5px solid #c6c5c5;
+    transition: 0.3s all;
+}
+img.two:hover{
+    transform: scale(1.06);
+}
+img.three:hover{
+    transform: scale(1.06);
+}
+img.four:hover{
+    transform: scale(1.06);
+}
+
+/*---------Image animation in added through JS file---------*/
+.animateProjImg{
+    animation: animateprojimage 1s ease forwards;
+}
+@keyframes animateprojimage{
+    0%{
+        transform: translateY(20px)
+    }
+    100%{
+        transform: translateY(0px)
+    }
+}
+
+
+/*------------ABOUT PAGE---------------*/
+.about2{
+    display: flex;
+    background-color:#F2EDE6;
+    margin-top:-15px;
+    padding:55px 0 50px;
+}
+.about2 img{
+    flex:1;
+    width:500px;
+}
+.about2 div{
+    flex:1;
+    padding: 50px;
+}
+.about2 div h3{
+    text-align:center;
+    font-size:2.5rem;
+    margin: 20px 0 10px;
+}
+.about2 div p{
+    text-align: center;
+}
+/*--------team---------*/
+.our-team{
+    margin: 80px 0;
+}
+.our-team h3{
+text-align: center;
+margin-bottom:25px;
+font-size: 2rem;
+}
+.team{
+    display: flex;
+    justify-content:space-around;
+}
+.team img{
+    width:300px;
+    height:300px;
+    border-radius:10px;
+}
+.team h4{
+    font-family: montserrat;
+    font-weight: 400px;
+}
+.team h4, .team p{
+    text-align: center;
+}
+
+
+
+
