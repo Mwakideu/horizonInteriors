@@ -866,9 +866,9 @@ font-size: 2rem;
 
 
 /*---------------Mobile Section---------*/
-@media(max-width:1024px){
+@media(max-width: 1024px){
     .header-section{
-        height:80vh;
+        height:70vh;
         background:  linear-gradient(
         to top,
         rgba(242, 237, 230, 0.95) 0%,   /* Warm Cream */
@@ -983,6 +983,13 @@ font-size: 2rem;
     /*--------Intersect Section---------*/
     .intersect-content{
         flex-direction: column;
+    }
+    /*----------Intersect Section-------*/
+    .intersect-content .counter{
+        font-size:10rem;
+    }
+    .intersect-content .years p{
+        font-size:1.6rem;
     }
     
     /*---------Services----------*/
@@ -1155,21 +1162,19 @@ font-size: 2rem;
     nav{
         padding: 15px 0;
     }
-    nav .show{
+    nav .show, nav .hide{
         font-size:1.2rem;
     }
     .header-content h1{
         font-size: 2.5rem;    
     }
-    .header-content p{
-        display:none;
-    }
+    
 
     /*----------About Section-------*/
     .about div h3{
         font-size: 2.5rem;
         text-align: left;
-        Margin-right: 0px;
+        margin-right: 0px;
     }
     .about-contents div p{
         text-align:left;
