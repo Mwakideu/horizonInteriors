@@ -1155,9 +1155,8 @@ font-size: 2rem;
         rgba(242, 237, 230, 0) 75%
         ), url(./images/living-room.jfif);
         background-repeat: no-repeat;
-        background-position: center;
+        background-position: left;
         background-size: cover;
-        position:relative;
     }
     .header-section .black-logo-icon{
         width:32px;
