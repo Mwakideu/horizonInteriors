@@ -903,7 +903,7 @@ font-size: 2rem;
     .nav-links{
         flex-direction: column;
         position:absolute;
-        top:70px;
+        top:50px;
         right:0px;
         background-color:#F2EDE6;
         width:200px;
@@ -1154,9 +1154,13 @@ font-size: 2rem;
         rgba(242, 237, 230, 0.4) 55%,
         rgba(242, 237, 230, 0) 75%
         ), url(./images/living-room.jfif);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        position:relative;
     }
     .header-section .black-logo-icon{
-        width:30px;
+        width:32px;
         margin-left:20px;
     }
     nav{

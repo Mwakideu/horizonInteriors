@@ -132,3 +132,7 @@ document.addEventListener('click', function(e){
         hideMenu();
     }
 });
+
+window.addEventListener('pageshow', function() {
+    navMenu.classList.remove('active');
+});
