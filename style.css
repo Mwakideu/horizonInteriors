@@ -868,7 +868,7 @@ font-size: 2rem;
 /*---------------Mobile Section---------*/
 @media(max-width:1024px){
     .header-section{
-        height:75vh;
+        height:80vh;
         background:  linear-gradient(
         to top,
         rgba(242, 237, 230, 0.95) 0%,   /* Warm Cream */
@@ -958,8 +958,8 @@ font-size: 2rem;
     }
     .header-content .btn1, .allHeader-content .btn1{
         float:left;
-}
-.header-content .btn2, .allHeader-content .btn2{
+    }
+    .header-content .btn2, .allHeader-content .btn2{
         float:left;
         margin:15px 0 0 10px;
     }
@@ -1139,24 +1139,30 @@ font-size: 2rem;
 
 @media(max-width: 768px){
     .header-section{
-        height:70vh;
+        height:100vh;
         background:  linear-gradient(
         to top,
         rgba(242, 237, 230, 0.95) 0%,   /* Warm Cream */
-        rgba(242, 237, 230, 0.8) 30%,
+        rgba(242, 237, 230, 0.8) 10%,
         rgba(242, 237, 230, 0.4) 55%,
         rgba(242, 237, 230, 0) 75%
         ), url(./images/living-room.jfif);
     }
     .header-section .black-logo-icon{
-        width:50px;
+        width:30px;
         margin-left:20px;
     }
     nav{
-        padding: 20px 0;
+        padding: 15px 0;
+    }
+    nav .show{
+        font-size:1.2rem;
     }
     .header-content h1{
         font-size: 2.5rem;    
+    }
+    .header-content p{
+        display:none;
     }
 
     /*----------About Section-------*/
@@ -1168,6 +1174,14 @@ font-size: 2rem;
     .about-contents div p{
         text-align:left;
         margin-right:0px;
+    }
+
+    /*----------Intersect Section-------*/
+    .intersect-content .counter{
+        font-size:8rem;
+    }
+    .intersect-content .years p{
+        font-size:1.4rem;
     }
 
     /*----------Services Section--------*/
