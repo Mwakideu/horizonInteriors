@@ -226,6 +226,7 @@ text-align: center;
     background-color:#3A3A3A;
     padding:20px 40px;
     gap:20px;
+    overflow-x: clip;
 }
 .intersect-content .years{
     border: solid #A59B92 10px;
@@ -234,6 +235,7 @@ text-align: center;
     padding: 10px;
     flex:1;
     justify-content: center;
+    overflow-x: clip;
 }
 .intersect-content .counter{
     font-size: 10rem;
@@ -243,7 +245,7 @@ text-align: center;
 
 /*-----Animate years subsection-----*/
 .reveal.fade-left{
-    transform:translateX(-60px);
+    transform:translateX(-40px);
     transition: transform 0.4s ease-in;
     transition-delay: 0.4s;
 }
@@ -274,7 +276,7 @@ text-align: center;
 
 /*-----Animate years subsection-----*/
 .reveal.fade-right{
-    transform:translateX(100px);
+    transform:translateX(40px);
     opacity: 0;
     transition: transform 0.4s ease-in, opacity 0.4s ease-in;
     transition-delay: 0.3s;
