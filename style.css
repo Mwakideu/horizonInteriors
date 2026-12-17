@@ -49,6 +49,9 @@ nav {
     width:100%;
     margin: 5px 0 5px 100px;
 }
+.header-section .nav-links .active{
+    color:#7B5A1A;
+}
 nav .show, nav .hide{
     display: none;
 }
@@ -78,8 +81,22 @@ nav .show, nav .hide{
 }
 .header-content{
   margin: 80px 50px 0 0;
-  text-align: right;
+  text-align: right; 
 }
+
+/*------Section animation-----*/
+.reveal.fadeUp{
+    transform:translateY(25px);
+    opacity:0;
+    transition: transform 0.5s ease-in, opacity 0.5s ease-in;
+}
+.reveal.fadeUp.animate{
+    transform:translateY(0px);
+    opacity:1;
+}
+
+/*------------------------------*/
+
 .header-content h2{
     color:#7B5A1A;
     font-size: 1rem;
@@ -223,6 +240,18 @@ text-align: center;
     font-weight:800;
     color:#7B5A1A; 
 }
+
+/*-----Animate years subsection-----*/
+.reveal.fade-left{
+    transform:translateX(-60px);
+    transition: transform 0.4s ease-in;
+    transition-delay: 0.4s;
+}
+.reveal.fade-left.animate{
+    transform:translateX(0px);
+}
+
+/*----------------------------------*/
 .intersect-content .years p{
     color:#F2EDE6;
     font-size: 1.6rem;
@@ -242,6 +271,20 @@ text-align: center;
     margin-bottom: auto;
     color:#F2EDE6;
 }
+
+/*-----Animate years subsection-----*/
+.reveal.fade-right{
+    transform:translateX(100px);
+    opacity: 0;
+    transition: transform 0.4s ease-in, opacity 0.4s ease-in;
+    transition-delay: 0.3s;
+}
+.reveal.fade-right.animate{
+    transform:translateX(0px);
+    opacity:1;
+}
+
+/*----------------------------------*/
 
 
 /*------Services--------*/
@@ -1253,6 +1296,9 @@ font-size: 2rem;
     }
     .services-page .ID-serve .serv1-content img{
         height: 300px;
+    }
+    .services-page .one, .services-page .three, .services-page .five{
+        flex-direction: column-reverse;
     }
 
 

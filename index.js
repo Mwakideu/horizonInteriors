@@ -136,3 +136,27 @@ document.addEventListener('click', function(e){
 window.addEventListener('pageshow', function() {
     navMenu.classList.remove('active');
 });
+
+
+//==============INTERSECTION OBSERVER ANIMATION===========
+
+if('.reveal'){
+let sectionsAnimated = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver((entries)=>{
+    entries.forEach((entry)=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('animate');
+
+            observer.unobserve(entry.target);
+        }
+    })
+},{
+    threshold: 0.3
+});
+
+sectionsAnimated.forEach((section)=>{
+    observer.observe(section);
+});
+
+}
