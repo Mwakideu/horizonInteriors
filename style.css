@@ -246,11 +246,13 @@ text-align: center;
 /*-----Animate years subsection-----*/
 .reveal.fade-left{
     transform:translateX(-40px);
+    opacity:0;
     transition: transform 0.4s ease-in;
-    transition-delay: 0.4s;
+    transition-delay: 0.3s;
 }
 .reveal.fade-left.animate{
     transform:translateX(0px);
+    opacity:1;
 }
 
 /*----------------------------------*/
@@ -770,6 +772,10 @@ img.three:hover{
 }
 img.four:hover{
     transform: scale(1.06);
+}
+
+.pop-upImg{
+    display:none;
 }
 
 /*---------Image animation in added through JS file---------*/
@@ -1305,6 +1311,7 @@ font-size: 2rem;
 
 
     /*-------------PROJECT PAGE------------*/
+    
     .projectB img.two{
         height:70px;
         width:70px;
@@ -1330,7 +1337,31 @@ font-size: 2rem;
     .projectB h4, .projectB p{
         text-align: center;
     }
-
+    .pop-upImg{
+        position:fixed;
+        display:flex;
+        flex-direction:column;
+        top:0;
+        left:0;
+        width:100vw;
+        height:100vh;
+        justify-content: center;
+        align-items: center;
+        z-index: 500;
+        background-color: rgba(0, 0, 0, 0.85);
+        display:none;
+    }
+    .pop-upImg i{
+        width:90%;
+        margin-bottom:10%;
+        text-align:right;
+        color:#c6c5c5;
+    }
+    .pop-upImg .main-img{
+        border-radius:10px;
+        max-width:90%;
+        max-height:90%;
+    }
 
     /*----------ABOUT PAGE---------*/
     .about2{

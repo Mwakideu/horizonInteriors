@@ -91,6 +91,24 @@ projects.forEach((project)=>{
     if(project){
         let activeImg = project.querySelector('.active-img');
         let projectImages = project.querySelectorAll('.imgClick');
+        let popupImg = document.querySelector('.pop-upImg');
+        let mainImg = document.querySelector('.main-img');
+        let closeImg = document.querySelector('.close-img');
+
+        //make popup image appear when active image is clicked
+        activeImg.addEventListener("click", ()=>{
+            if(window.innerWidth <= 768){
+            mainImg.src = activeImg.src;
+            popupImg.style.display = 'flex';
+            }
+        });
+
+        //close popup image
+        closeImg.addEventListener('click', ()=>{
+            if(window.innerWidth <= 768){
+             popupImg.style.display = 'none';
+            }
+        });
 
         projectImages.forEach((image) =>{
 
